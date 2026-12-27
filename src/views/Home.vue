@@ -1,4 +1,10 @@
 <script  setup>
+import htmlIcon from '../assets/tech/html.svg'
+import cssIcon from '../assets/tech/css3.svg'
+import jsIcon from '../assets/tech/javascript.svg'
+import wordpressIcon from '../assets/tech/wordpress.svg'
+import photoshopIcon from '../assets/tech/photoshop.svg'
+import illustratorIcon from '../assets/tech/illustrator.svg'
 import Colaborar from '../components/Colaborar.vue'
 import { ref, onMounted, nextTick } from "vue"
 //typed
@@ -16,12 +22,12 @@ import { Autoplay, Navigation, Pagination } from 'swiper/modules'
 
 // Lista de logos
 const logos = [
-  '/img/html.svg',
-  '/img/css3.svg',
-  '/img/javascript.svg',
-  '/img/wordpress.svg',
-  '/img/photoshop.svg',
-  '/img/illustrator.svg'
+  htmlIcon,
+  cssIcon,
+  jsIcon,
+  wordpressIcon,
+  photoshopIcon,
+  illustratorIcon
 ]
 
 

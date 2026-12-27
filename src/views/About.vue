@@ -1,49 +1,58 @@
 <script  setup>
+import htmlIcon from '../assets/tech/html.svg'
+import cssIcon from '../assets/tech/css3.svg'
+import jsIcon from '../assets/tech/javascript.svg'
+import figmaIcon from '../assets/tech/figma.svg'
+import wordpressIcon from '../assets/tech/wordpress.svg'
+import reactIcon from '../assets/tech/react_logo.png'
+import pythonIcon from '../assets/tech/python-svgrepo-com.svg'
+import expressIcon from '../assets/tech/express.png'
+import tailwindIcon from '../assets/tech/tailwind.png'
 import Colaborar from '../components/Colaborar.vue';
 import { ref } from 'vue';
 
 const items = ref([{
     name: 'HTML',
-    icon: '/img/html.svg',
+    icon: htmlIcon,
     text: 'HTML me permite estructurar páginas web de manera lógica y accesible, creando la base de contenido para todos mis proyectos.'},
     {
     name: 'CSS',
-    icon: '/img/css3.svg',
+    icon: cssIcon,
     text: 'CSS lo uso para estilizar y diseñar sitios web responsivos, aplicando layouts, colores y tipografías que mejoran la experiencia visual.'
     },
     {
     name: 'JavaScript',
-    icon: '/img/javascript.svg',
+    icon: jsIcon,
     text: 'JavaScript añade interactividad a mis sitios, permitiendo funciones dinámicas como animaciones y formularios que mejoran la usabilidad.'
     },
     {
         name: 'Figma',
-        icon: '/img/figma.svg',
+        icon: figmaIcon,
         text: 'Uso Figma para diseñar interfaces y prototipos interactivos, colaborando en tiempo real para optimizar la experiencia del usuario en proyectos web.'
     },
     {
         name: 'Wordpress',
-        icon: '/img/wordpress.svg',
+        icon: wordpressIcon,
         text: 'Desarrollo sitios autoadministrables con WordPress, utilizando divi o elementor conforme lo que pida el cliente.'
     },
     {
         name: 'React',
-        icon: '/img/react_logo.png',
+        icon: reactIcon,
         text: 'Desarrollo aplicaciones web modernas y dinámicas con React, aprovechando su arquitectura de componentes para crear interfaces de usuario reactivas y escalables.'
     },
     {
         name: 'Python',
-        icon: '/img/python-svgrepo-com.svg',
+        icon: pythonIcon,
         text: 'Desarrollo aplicaciones web modernas y dinámicas con Python, aprovechando su arquitectura de componentes para crear interfaces de usuario reactivas y escalables.'
     },
     {
         name: 'Express',
-        icon: '/img/express.png',
+        icon: expressIcon,
         text: 'Desarrollo aplicaciones web modernas y dinámicas con Express, aprovechando su arquitectura de componentes para crear interfaces de usuario reactivas y escalables.'
     },
     {
         name: 'Tailwind',
-        icon: '/img/tailwind.png',
+        icon: tailwindIcon,
         text: 'Desarrollo aplicaciones web modernas y dinámicas con tailwind, aprovechando su arquitectura de componentes para crear interfaces de usuario reactivas y escalables.'
     }
 
